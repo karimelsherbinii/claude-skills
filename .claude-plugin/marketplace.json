@@ -10,7 +10,9 @@
   },
   "plugins": [
     {
-      "source": "./plugins/karim-toolkit"
+      "name": "karim-toolkit",
+      "source": "./plugins/karim-toolkit",
+      "description": "UI/UX build rules for app screens (Flutter and web) plus a two-pass team-lead code review."
     }
   ]
 }
