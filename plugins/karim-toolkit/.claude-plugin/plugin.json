@@ -1,0 +1,11 @@
+{
+  "name": "karim-toolkit",
+  "description": "UI/UX build rules for app screens (Flutter and web) plus a two-pass team-lead code review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Karim Fathy"
+  },
+  "homepage": "https://github.com/karimelsherbinii/claude-skills",
+  "license": "MIT",
+  "keywords": ["ui", "ux", "design-system", "code-review", "clean-code", "flutter"]
+}

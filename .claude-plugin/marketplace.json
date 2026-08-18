@@ -1,0 +1,16 @@
+{
+  "name": "karim-skills",
+  "owner": {
+    "name": "Karim Fathy",
+    "url": "https://github.com/karimelsherbinii"
+  },
+  "metadata": {
+    "description": "Karim's Claude Code skills: UI/UX build rules and team-lead code review.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "source": "./plugins/karim-toolkit"
+    }
+  ]
+}
