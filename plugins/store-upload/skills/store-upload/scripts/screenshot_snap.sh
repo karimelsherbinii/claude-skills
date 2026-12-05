@@ -29,7 +29,7 @@ if [ "$PLATFORM" = ios ]; then
     [ -n "$udid" ] || die "no matching simulator — Xcode > Settings > Components (iOS), or xcrun simctl create"
     echo "+ boot $(sims | awk -F'|' -v u="$udid" '$1==u{print $2}')"
     xcrun simctl boot "$udid" 2>/dev/null || true
-    open -b com.apple.iphonesimulator 2>/dev/null || true      # the window is optional
+    open -b com.apple.iphonesimulator 2>/dev/null || open "$(xcode-select -p)/Applications/Simulator.app" 2>/dev/null || true   # the window is optional
     xcrun simctl bootstatus "$udid" -b >/dev/null 2>&1 || true
   fi
   booted=$(sims | awk -F'|' '$3=="Booted"{print $2; exit}')

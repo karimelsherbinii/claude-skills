@@ -50,6 +50,13 @@ Triggers on "review this PR", "audit this code", "راجع الكود ده".
 ### `store-upload` (plugin)
 
 Ship Flutter apps from your Mac to Google Play and the App Store, without CI.
+**[Full guide with screenshots →](plugins/store-upload/README.md)**
+
+<p align="center">
+  <img src="plugins/store-upload/docs/images/pocketly-store-en-1.png" width="180" alt="Store screenshot made with store-upload">
+  <img src="plugins/store-upload/docs/images/pocketly-store-en-2.png" width="180" alt="Second store screenshot made with store-upload">
+  <img src="plugins/store-upload/docs/images/pocketly-store-ar-1.png" width="180" alt="Arabic store screenshot made with store-upload">
+</p>
 
 - **Setup**: the first run checks every tool (fastlane, Xcode, Android SDK, Node, Chrome …), installs the missing ones after you say yes, and walks you through one credentials profile per developer account.
 - **Release**: preflight, a build number neither store has used, a signed AAB/IPA, a confirmation gate, then the upload. It can also promote a tested build to production.

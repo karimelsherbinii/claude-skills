@@ -1,7 +1,7 @@
 {
   "name": "store-upload",
   "description": "Ship Flutter apps from your Mac to Google Play and the App Store: one-time setup that installs what is missing, signed builds, build numbers the stores have not used, uploads behind a confirmation gate, promote to production, store screenshots (capture, frame with ICoreSoft Screenshot Studio, size check) and store listing text pulled and pushed as files.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": { "name": "Karim Fathy" },
   "homepage": "https://github.com/karimelsherbinii/claude-skills",
   "license": "MIT",
