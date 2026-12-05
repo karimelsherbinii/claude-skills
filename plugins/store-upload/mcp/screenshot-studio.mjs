@@ -85,10 +85,16 @@ class Browser {
       },
     };
   }
-  close() {
+  async close() {
+    // Cleanup never fails a tool call: the work is already written. Chrome keeps writing its
+    // profile until it has exited, so wait for the exit before removing the folder.
     try { this.ws.close(); } catch { /* ignore */ }
+    const exited = this.proc.exitCode !== null ? Promise.resolve()
+      : new Promise((r) => { this.proc.once('exit', r); setTimeout(r, 5000); });
     try { this.proc.kill('SIGKILL'); } catch { /* ignore */ }
-    fs.rmSync(this.profile, { recursive: true, force: true });
+    await exited;
+    try { fs.rmSync(this.profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); }
+    catch (e) { log('could not remove temp profile', this.profile, e.code || e.message); }
   }
 }
 
@@ -108,7 +114,7 @@ async function withStudio(url, fn) {
     }
     return await fn(page);
   } finally {
-    browser.close();
+    await browser.close();
   }
 }
 
