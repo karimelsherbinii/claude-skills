@@ -1,5 +1,7 @@
 # store-upload: ship Flutter apps to Google Play and the App Store from Claude Code
 
+[![GitHub stars](https://img.shields.io/github/stars/karimelsherbinii/claude-skills?style=social)](https://github.com/karimelsherbinii/claude-skills/stargazers)
+
 Upload a Flutter app from your Mac to **Google Play** and **App Store / TestFlight**, make **store screenshots**, and manage the **store listing**, all by asking Claude in plain English or Arabic. No dashboard, no CI, no clicking through consoles.
 
 <p align="center">
@@ -175,3 +177,7 @@ No. Build uploads never touch the listing. The listing has its own command and i
 <details><summary>Do I need the ICoreSoft site for screenshots?</summary>
 The MCP uses the public Screenshot Studio page. Without a network connection the skill falls back to a local framing script.
 </details>
+
+---
+
+If store-upload saved you a release headache, please ⭐ [star the repo](https://github.com/karimelsherbinii/claude-skills) so other Flutter developers can find it.

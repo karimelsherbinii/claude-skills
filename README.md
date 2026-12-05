@@ -1,5 +1,9 @@
 # Karim's Claude Code Skills
 
+[![GitHub stars](https://img.shields.io/github/stars/karimelsherbinii/claude-skills?style=social)](https://github.com/karimelsherbinii/claude-skills/stargazers)
+
+If one of these saves you time, a ⭐ on the repo helps other developers find it.
+
 A Claude Code plugin marketplace with the skills I use daily.
 
 ## Install
