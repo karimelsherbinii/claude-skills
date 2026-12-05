@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "screenshot-studio": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/screenshot-studio.mjs"]
+    }
+  }
+}

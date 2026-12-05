@@ -7,6 +7,7 @@ A Claude Code plugin marketplace with the skills I use daily.
 ```bash
 claude plugin marketplace add karimelsherbinii/claude-skills
 claude plugin install karim-toolkit@karim-skills
+claude plugin install store-upload@karim-skills
 ```
 
 Or run `/plugin` inside Claude Code, pick **karim-skills**, and install
@@ -46,6 +47,24 @@ before anything is posted to the PR.
 
 Triggers on "review this PR", "audit this code", "راجع الكود ده".
 
+### `store-upload` (plugin)
+
+Ship Flutter apps from your Mac to Google Play and the App Store, without CI.
+
+- **Setup**: the first run checks every tool (fastlane, Xcode, Android SDK, Node, Chrome …), installs the missing ones after you say yes, and walks you through one credentials profile per developer account.
+- **Release**: preflight, a build number neither store has used, a signed AAB/IPA, a confirmation gate, then the upload. It can also promote a tested build to production.
+- **Screenshots**:
+  - Capture from the simulator or emulator, by hand or with an `integration_test` that taps through the app.
+  - Frame them with [ICoreSoft Screenshot Studio](https://icoresoft.org/apps/screenshot-studio) through the bundled `screenshot-studio` MCP server.
+  - Check every size against what the stores accept.
+- **Listing**:
+  - Pull the live store text and images into `store/` as files, edit them, validate them with Google, then push.
+  - Guidance for the Data safety, App Privacy and content-rating forms, with answers taken from the app's code.
+
+Nothing is uploaded or published without your yes in the chat. Requires macOS for iOS (Android works anywhere), Flutter, and Node 22+ for the MCP.
+
+Ask Claude: «جهزلي الجهاز للرفع» or "set up store uploads" to start.
+
 ## Repository layout
 
 ```
@@ -55,6 +74,11 @@ plugins/karim-toolkit/
   skills/karim-ui-ux/SKILL.md
   skills/clean-code-review/SKILL.md
   skills/clean-code-review/references/
+plugins/store-upload/
+  .claude-plugin/plugin.json
+  .mcp.json                         # screenshot-studio MCP server
+  mcp/screenshot-studio.mjs         # zero-dependency, drives Studio in headless Chrome
+  skills/store-upload/              # SKILL.md, scripts/, references/, assets/
 ```
 
 Adding a skill: drop the folder under `plugins/karim-toolkit/skills/`, bump

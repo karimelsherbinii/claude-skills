@@ -5,7 +5,7 @@
     "url": "https://github.com/karimelsherbinii"
   },
   "metadata": {
-    "description": "Karim's Claude Code skills: UI/UX build rules and team-lead code review.",
+    "description": "Karim's Claude Code plugins: UI/UX build rules, team-lead code review, and shipping Flutter apps to Google Play and the App Store.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -13,6 +13,11 @@
       "name": "karim-toolkit",
       "source": "./plugins/karim-toolkit",
       "description": "UI/UX build rules for app screens (Flutter and web) plus a two-pass team-lead code review."
+    },
+    {
+      "name": "store-upload",
+      "source": "./plugins/store-upload",
+      "description": "Ship Flutter apps to Google Play and the App Store from your Mac: setup, signed builds, uploads with a confirmation gate, promote, store screenshots via Screenshot Studio, and store listings as files."
     }
   ]
 }
