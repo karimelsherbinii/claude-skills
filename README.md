@@ -54,12 +54,12 @@ Triggers on "review this PR", "audit this code", "راجع الكود ده".
 ### `store-upload` (plugin)
 
 Ship Flutter apps from your Mac to Google Play and the App Store, without CI.
-**[Full guide with screenshots →](plugins/store-upload/README.md)**
+Now lives in its own repo: **[karimelsherbinii/store-upload](https://github.com/karimelsherbinii/store-upload)** (full guide, screenshots, and its own ⭐). It still installs from this marketplace.
 
 <p align="center">
-  <img src="plugins/store-upload/docs/images/pocketly-store-en-1.png" width="180" alt="Store screenshot made with store-upload">
-  <img src="plugins/store-upload/docs/images/pocketly-store-en-2.png" width="180" alt="Second store screenshot made with store-upload">
-  <img src="plugins/store-upload/docs/images/pocketly-store-ar-1.png" width="180" alt="Arabic store screenshot made with store-upload">
+  <img src="https://raw.githubusercontent.com/karimelsherbinii/store-upload/main/docs/images/pocketly-store-en-1.png" width="180" alt="Store screenshot made with store-upload">
+  <img src="https://raw.githubusercontent.com/karimelsherbinii/store-upload/main/docs/images/pocketly-store-en-2.png" width="180" alt="Second store screenshot made with store-upload">
+  <img src="https://raw.githubusercontent.com/karimelsherbinii/store-upload/main/docs/images/pocketly-store-ar-1.png" width="180" alt="Arabic store screenshot made with store-upload">
 </p>
 
 - **Setup**: the first run checks every tool (fastlane, Xcode, Android SDK, Node, Chrome …), installs the missing ones after you say yes, and walks you through one credentials profile per developer account.
@@ -85,11 +85,6 @@ plugins/karim-toolkit/
   skills/karim-ui-ux/SKILL.md
   skills/clean-code-review/SKILL.md
   skills/clean-code-review/references/
-plugins/store-upload/
-  .claude-plugin/plugin.json
-  .mcp.json                         # screenshot-studio MCP server
-  mcp/screenshot-studio.mjs         # zero-dependency, drives Studio in headless Chrome
-  skills/store-upload/              # SKILL.md, scripts/, references/, assets/
 ```
 
 Adding a skill: drop the folder under `plugins/karim-toolkit/skills/`, bump

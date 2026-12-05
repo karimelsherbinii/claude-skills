@@ -16,7 +16,10 @@
     },
     {
       "name": "store-upload",
-      "source": "./plugins/store-upload",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/karimelsherbinii/store-upload.git"
+      },
       "description": "Ship Flutter apps to Google Play and the App Store from your Mac: setup, signed builds, uploads with a confirmation gate, promote, store screenshots via Screenshot Studio, and store listings as files."
     }
   ]
